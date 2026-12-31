@@ -1,2 +1,6 @@
-# c-programming-practice
-Basic Python scripts and exercises I'm practicing before university
+# C Programming Practice
+
+A collection of my C programming practice files, exercises, and small projects as I learn C.
+
+## Files
+- `hello.c` - First Hello World program
